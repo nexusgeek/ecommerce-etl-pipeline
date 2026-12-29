@@ -18,3 +18,10 @@ An end-to-end Python ETL pipeline that extracts live e-commerce product data fro
    `DB_URL=postgresql+psycopg://username:password@localhost:5432/your_database`
 3. Run the script:
    `python etl_pipeline.py`
+   ## Output Preview
+
+### 1. Python ETL Pipeline Execution
+![Python Pipeline Output](output(py).png)
+
+### 2. PostgreSQL Database Table (`ecommerce_products`)
+![PostgreSQL Table Output](output(psql).png)
